@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Contacto - barbería Alura</title>
         <link rel="stylesheet" href="reset.css">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="mejoras.css">
     </head>
     <body>
         <header>
@@ -22,7 +23,7 @@
             </div>
         </header>
         <main>
-            <form>
+            <form id="cita">
                 <label for="nombreapellido">Nombre y Apellido</label>
                 <input type="text" id="nombreapellido" class="input-padron" required>
 
@@ -50,18 +51,19 @@
                 </fieldset>
 
                 <fieldset>
-                    <legend>¿En cuál horario prefiere ser atentido?</legend>
-                    <select>
+                    <legend>¿En cuál horario prefiere ser atendido?</legend>
+                    <select id="horario" aria-label="Horario preferido">
                         <option>Mañana</option>
                         <option>Tarde</option>
                         <option>Noche</option>
                     </select>
                 </fieldset>
 
-                <label class="checkbox"><input type="checkbox" checked>¿Le gustaría recibir novedades de la Barbería Alura?</label>
+                <label class="checkbox"><input type="checkbox">¿Le gustaría recibir novedades de la Barbería Alura?</label>
 
                 <input type="submit" value="Enviar Formulario" class="enviar"> 
 
+                <p id="estado" role="status">Al enviar se abrirá tu correo; este sitio no guarda tus datos.</p>
             </form>
             
             <table>
@@ -89,7 +91,8 @@
         </main>
         <footer>
             <img src="imágenes barberia/logo-blanco.png" alt="Logo de la Barbería Alura">
-            <p class="Copyright">&copy Copyright Barbería Alura - 2020</p>
+            <p class="Copyright">&copy Copyright Barbería Alura - 2026</p>
         </footer>
+        <script src="cita.js"></script>
     </body>
 </html> 
